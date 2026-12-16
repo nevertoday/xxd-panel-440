@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 440｜Scissor-Cut Stickers: keeps the photo above and turns its objects, a person's action and the scene into four naive journal stickers on white. Wobbly single black lines, limited flat colour and coloured-pencil dry-brush fills sit on polygonal soft backings cut with straight scissor snips. Hues follow the photo in a high-key pastel, warm analogous colour with one complementary accent. An offset two-by-two grid balances large against small on the diagonals and gathers into one small central cluster, with wide margins and no decoration in the blanks. Each colour strip is handwritten with the same pen: an object plus an adjective, no reflection; any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-440 or asks for journal stickers, scissor-cut pastel backings or handwritten object notes from a photo.",
+  "short_description": "剪边四贴：把照片里的物件、动作和场景收成白底上的一小簇稚拙贴纸",
+  "zh-CN": {
+    "name": "剪边四贴",
+    "tagline": "把照片里的物件、动作和场景收成白底上一小簇稚拙贴纸。",
+    "look": "上半留着原照片，物件、有人时的动作和场景仍是摄影的样子，这里不加新的字。下半是洁白底上的手账贴纸式稚拙涂鸦，颤笔黑色单线配限色平涂和彩铅式干擦填色，每幅都压在剪刀直切的多边形柔色衬底上。色相随照片变化，却锁在高调粉彩里，暖色邻近色统在一起，只点补色，看起来软萌、温暖、雀跃。贴纸错位排成田字格，对角以大小配重，整组收成小簇，只占下半中央很小的位置，空白明显多于图文，页边留得很宽，图文不碰画边，空白处不加装饰。每枚下方贴色条，小字用同一支笔手写，像手账随手记，写出照片里的具体物件再配形容词，不写感悟。文字不限语种，用到中文时写简体。",
+    "traits": [
+      "颤笔黑色单线",
+      "剪刀直切的柔色衬底",
+      "高调粉彩与补色点缀",
+      "错位田字格小簇",
+      "色条手写物件形容词"
+    ],
+    "good": [
+      "物件少而清楚的照片：一只猫、一顶草帽、一套茶具、一辆自行车",
+      "能拆成几件东西的人或场景：花丛里的人、海边的灯塔、巷子里晾着的衣服",
+      "吃食和日常小物：草莓、可颂、彩笔、长尾夹"
+    ],
+    "poor": [
+      "要留住整条街、整片细节或一群人的需求，画面只收成中央一小簇贴纸",
+      "想要写实描摹、光滑矢量或满版画面的需求",
+      "想在空白处加装饰、把标签写成感悟，或改成印刷体的需求"
+    ]
+  },
+  "en": {
+    "name": "Scissor-Cut Stickers",
+    "tagline": "Turns the objects, action and scene in your photo into a small cluster of naive stickers on white.",
+    "look": "The upper half keeps the photograph, so the objects, any person's action and the scene stay photographic, and no new words are added there. The lower half is naive journal-sticker doodles on a clean white ground: a wobbly black line, limited flat colour and coloured-pencil dry-brush fill, each drawing pressed onto a polygonal soft-colour backing cut with straight scissor snips. Hues follow the photo but stay high-key pastel, warm analogous colours held together, with a complementary accent, and the feeling is soft, warm and cheerful. The stickers sit in an offset grid, large balanced against small on the diagonals, gathered into a small cluster at the centre of the lower half, with clearly more empty space than image and text, wide margins, nothing touching the edges, and nothing decorative in the blanks. A colour strip sits under each drawing, its small letters handwritten with the same pen as a casual journal note that names a concrete object from the photo and adds an adjective, with no reflection. Words may be in any language, and Chinese, when used, is in simplified characters.",
+    "traits": [
+      "Wobbly black single line",
+      "Scissor-cut soft backings",
+      "High-key pastel with an accent",
+      "Offset grid in a small cluster",
+      "Handwritten object labels"
+    ],
+    "good": [
+      "A photo with a few clear things: a cat, a straw hat, a tea set, a bicycle",
+      "A person or a place that breaks into a handful of objects: someone among flowers, a lighthouse by the sea, laundry in an alley",
+      "Food and everyday things: strawberries, a croissant, coloured pencils, binder clips"
+    ],
+    "poor": [
+      "A request to keep a whole street, every detail or a crowd, because the picture becomes a small central cluster of stickers",
+      "A request for a realistic drawing, smooth vector art or a design that fills the page",
+      "A request to decorate the empty areas, to write reflections on the labels, or to set the notes in print type"
+    ]
+  },
+  "ja": {
+    "name": "はさみ切りシール",
+    "tagline": "写真の物と動作と場面を、白い地の上の素朴なシールの小さな塊にします。",
+    "look": "上半分は撮ったままの写真です。物と、人がいればその動きと、場面はそのまま残り、新しい文字は入れません。下半分は真っ白な地の上の、手帳シールのような素朴な落書きです。揺れのある黒い単線に、限られた平塗りと、色鉛筆のような乾いた擦りを重ね、絵はそれぞれ、はさみの直線で切った多角形の淡い台紙に載ります。色は写真に沿いながら明るいパステルに固定し、暖かい似た色でまとめ、補色を少しだけ添え、やわらかく、暖かく、弾む感じにします。シールは田の字を少しずらして並べ、対角で大小を釣り合わせ、下半分の中央に小さな塊へ集めます。余白は図と文字より明らかに多く、周囲は広く取り、図も文字も端に触れず、空きに飾りは足しません。各シールの下に色帯を貼り、同じペンの小さな手書きで、写真の中の具体的な物に形容を添えた手帳の走り書きにします。感想は書きません。言語は問わず、中国語にするときは簡体字です。",
+    "traits": [
+      "揺れのある黒い単線",
+      "はさみで直線に切った淡い台紙",
+      "明るいパステルと補色",
+      "ずらした田の字の小さな塊",
+      "色帯の手書きメモ"
+    ],
+    "good": [
+      "輪郭のわかりやすい物が少し写った写真：猫、麦わら帽子、茶器、自転車",
+      "いくつかの物に分けられる人や場所：花の中の人、海辺の灯台、路地に干した洗濯物",
+      "食べ物と日用品：いちご、クロワッサン、色鉛筆、クリップ"
+    ],
+    "poor": [
+      "通り全体、細部の全部、群衆を残したい場合。画面は中央の小さなシールの塊になります",
+      "写実的な描き込み、滑らかなベクター、紙面いっぱいに描きたい場合",
+      "余白に飾りを足したい、ラベルを感想にしたい、活字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "가위 오린 스티커",
+    "tagline": "사진 속 사물과 동작과 장면을 흰 바탕 위의 소박한 스티커 뭉치로 바꿉니다.",
+    "look": "위쪽은 찍힌 그대로의 사진입니다. 사물과, 사람이 있으면 그 동작과, 장면은 그대로 남고 새 글자는 넣지 않습니다. 아래쪽은 깨끗한 흰 바탕 위의 수첩 스티커처럼 소박한 낙서입니다. 흔들리는 검은 단선에 제한된 평칠과 색연필 같은 마른 칠을 올리고, 그림마다 가위로 곧게 오린 다각형의 부드러운 색 받침 위에 앉힙니다. 색은 사진을 따르되 밝은 파스텔로 고정하고, 따뜻한 인접색으로 묶은 다음 보색을 조금 찍어 부드럽고 따뜻하고 들뜬 느낌이 나게 합니다. 스티커는 밭 모양 칸을 조금 어긋나게 두고 대각으로 크고 작음을 맞추며, 아래쪽 가운데 작은 뭉치로 모읍니다. 빈 곳이 그림과 글보다 분명히 많고, 가장자리 여백은 넓어 그림과 글이 끝에 닿지 않으며, 빈곳에는 장식을 넣지 않습니다. 스티커 아래마다 색 띠가 붙고, 같은 펜의 작은 손글씨로 사진 속 구체적인 물건에 형용사를 붙인 수첩 메모를 적습니다. 감상은 쓰지 않습니다. 언어는 가리지 않고, 중국어를 쓸 때는 간체입니다.",
+    "traits": [
+      "흔들리는 검은 단선",
+      "가위로 곧게 오린 색 받침",
+      "밝은 파스텔과 보색",
+      "어긋난 칸의 작은 뭉치",
+      "색 띠 위 손글씨"
+    ],
+    "good": [
+      "윤곽이 분명한 것이 몇 개 있는 사진: 고양이, 밀짚모자, 다기, 자전거",
+      "몇 가지로 나눌 수 있는 사람이나 장소: 꽃 사이의 사람, 바닷가 등대, 골목의 빨래",
+      "먹을 것과 생활 소품: 딸기, 크루아상, 색연필, 집게"
+    ],
+    "poor": [
+      "거리 전체나 세부 전부, 여러 사람을 그대로 두고 싶은 경우. 화면은 가운데 작은 스티커 뭉치가 됩니다",
+      "사실적으로 그리거나, 매끈한 벡터로 하거나, 지면을 가득 채우고 싶은 경우",
+      "빈곳에 장식을 넣거나, 라벨을 감상으로 쓰거나, 인쇄체로 바꾸고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ملصقات مقصوصة الحافة",
+    "tagline": "يحوّل أشياء الصورة وحركتها ومشهدها إلى عنقود صغير من الملصقات الساذجة على أرض بيضاء.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، فتبقى الأشياء وحركة الشخص إن وُجد والمشهد على حالها، بلا كلمات جديدة. يتحول النصف السفلي إلى خربشات ساذجة على هيئة ملصقات دفتر فوق أرض بيضاء نظيفة: خط أسود مفرد مائج، وتلوين مسطح محدود، وملء جاف يشبه أقلام التلوين، وكل رسم جالس على بطانة لينة كثيرة الأضلاع قُصّت بالمقص في خطوط مستقيمة. تتبع الألوان الصورة وتُحبس في مفتاح باستيل فاتح، بألوان دافئة متجاورة ولمسة من اللون المكمل، في شعور ناعم ودافئ ومبتهج. تصطف الملصقات في شبكة مزاحة، الكبير مقابل الصغير على القطرين، وتجتمع في عنقود صغير وسط النصف السفلي. الفراغ أوضح من الرسم والكتابة، والهوامش عريضة فلا يلامس شيء الحافة، ولا تُضاف زينة إلى الفراغ. تحت كل ملصق شريط ملون بخط اليد نفسه، ملاحظة دفتر قصيرة تسمي شيئاً محدداً من الصورة وتضيف إليه صفة، بلا خواطر. اللغة غير مقيدة، وإذا استُعملت الصينية كُتبت بالحروف المبسطة.",
+    "traits": [
+      "خط أسود مفرد مائج",
+      "بطانات مقصوصة بقص مستقيم",
+      "باستيل فاتح مع لون مكمل",
+      "شبكة مزاحة في عنقود صغير",
+      "ملصقات بخط اليد"
+    ],
+    "good": [
+      "صورة فيها أشياء قليلة واضحة: قطة، قبعة قش، طقم شاي، دراجة",
+      "شخص أو مكان ينقسم إلى بضعة أشياء: شخص بين الزهر، منارة على البحر، غسيل في زقاق",
+      "طعام وأشياء يومية: فراولة، كرواسون، أقلام ملونة، ملاقط"
+    ],
+    "poor": [
+      "طلب الإبقاء على شارع كامل أو كل التفاصيل أو حشد، لأن الصورة تصير عنقود ملصقات صغيراً في الوسط",
+      "طلب رسم واقعي أو رسم متجهي أملس أو تصميم يملأ الصفحة",
+      "طلب زينة في الفراغ، أو خواطر على الشريط، أو حروف مطبعية"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 440"
+  short_description: "剪边四贴：把照片里的物件、动作和场景收成白底上的一小簇稚拙贴纸"
+  default_prompt: "Use $xxd-panel-440 to turn my photo into Scissor-Cut Stickers artwork."
